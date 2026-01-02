@@ -1,0 +1,102 @@
+/* ===== MAIN CONTAINER ===== */
+#container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== BACKGROUND IMAGE ===== */
+body {
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== INPUT SECTION ===== */
+#search {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#search input {
+    flex: 1;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px solid #6a5acd;
+    outline: none;
+    font-size: 16px;
+}
+
+#search button {
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: #6a5acd;
+    border: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+#search button:hover {
+    background-color: #483d8b;
+}
+
+/* ===== TODO LIST ===== */
+.list-group {
+    padding: 0;
+    margin: 0;
+}
+
+.list-group-item {
+    list-style: none;
+    background: rgba(255,255,255,0.9);
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 6px solid #6a5acd;
+    transition: 0.3s ease-in-out;
+}
+
+.list-group-item:hover {
+    transform: scale(1.02);
+}
+
+/* ===== REMOVE BUTTON ===== */
+#rem {
+    background-color: #ff5c5c;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: white;
+    transition: 0.3s;
+}
+
+#rem:hover {
+    background-color: #e60000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    #container {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    #search {
+        flex-direction: column;
+    }
+
+    #search button {
+        width: 100%;
+    }
+}
